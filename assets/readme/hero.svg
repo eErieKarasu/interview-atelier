@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="394" viewBox="0 0 1200 394"
+     role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">面试手记 · Interview Atelier</title>
+  <desc id="desc">陶土色封面旁摊开一页练习手记。第一题是如何排查线上页面加载缓慢，页边批注提醒下次用首屏图片举例。</desc>
+  <defs>
+    <linearGradient id="fold">
+      <stop stop-color="#302820" stop-opacity="0"/>
+      <stop offset=".46" stop-color="#302820" stop-opacity=".09"/>
+      <stop offset=".5" stop-color="#302820" stop-opacity=".19"/>
+      <stop offset=".54" stop-color="#302820" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#302820" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g id="notebook">
+    <rect width="1200" height="394" rx="16" fill="#9E4629"/>
+    <path d="M568 0H1184Q1200 0 1200 16V378Q1200 394 1184 394H568Z" fill="#F6F3ED"/>
+    <path d="M30 0V394" stroke="#FFFDF9" stroke-opacity=".42" stroke-width="2" stroke-dasharray="6 7"/>
+    <path d="M0 0H56V394H0Z" transform="translate(540)" fill="url(#fold)"/>
+    <path d="M1082 0H1136V105L1109 84 1082 105Z" fill="#9E4629"/>
+  </g>
+
+  <g id="cover" fill="#FFFDF9" text-anchor="middle">
+    <path d="M87 80H254M346 80H513" stroke="#FFFDF9" stroke-opacity=".6" stroke-width="1.5"/>
+    <text x="302" y="94" font-family="Georgia,serif" font-size="54" font-style="italic">i.</text>
+    <text x="304" y="220" font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif"
+          font-size="100" font-weight="600" letter-spacing="8">面试手记</text>
+    <text x="299" y="305" font-family="'Bodoni 72',Didot,Georgia,'Times New Roman',serif"
+          font-size="54" font-style="italic">Interview Atelier</text>
+  </g>
+
+  <g id="question" fill="#302820" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="632" y="87" fill="#9E4629" font-size="50" font-family="Georgia,'Times New Roman',serif">Q.01</text>
+    <text x="770" y="82" font-size="23" fill="#6D6055" letter-spacing="2">项目与经历　/　挑战</text>
+    <path d="M632 116H1136M632 278H1136" stroke="#6D6055" stroke-opacity=".28" stroke-width="1.5"/>
+    <g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-weight="600" font-size="43">
+      <text x="630" y="181">你会如何排查一个线上</text>
+      <text x="630" y="243">页面加载缓慢的问题？</text>
+    </g>
+  </g>
+
+  <g id="review-note" fill="#9E4629">
+    <g fill="none" stroke="#9E4629" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M715 260Q793 252 895 258Q850 258 816 262" stroke-width="3.5"/>
+      <path d="M726 266Q663 278 660 323L672 313M660 323L652 309" stroke-width="3"/>
+    </g>
+    <text x="690" y="344" transform="rotate(-2 690 344)" font-size="34"
+          font-family="'Kaiti SC',STKaiti,KaiTi,'FangSong',serif">下次用首屏图片举个例子。</text>
+  </g>
+</svg>
