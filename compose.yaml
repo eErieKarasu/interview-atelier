@@ -1,0 +1,27 @@
+name: interview-atelier
+
+services:
+  interview:
+    build:
+      context: .
+    image: interview-atelier:local
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORT:-3210}:3000"
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+      DATA_DIR: /app/data
+      STATIC_DIR: /app/dist
+      AI_TIMEOUT_MS: ${AI_TIMEOUT_MS:-60000}
+    volumes:
+      - interview-data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  interview-data:

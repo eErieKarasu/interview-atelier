@@ -1,0 +1,331 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		000000000000000000000005 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = 1;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+		};
+		000000000000000000000006 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = 1;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				VALIDATE_PRODUCT = YES;
+			};
+		};
+		000000000000000000000007 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000005, 000000000000000000000006);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000B = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			path = "Atelier.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		00000000000000000000000C = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Atelier;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000D = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000E = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000000F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000010 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "app.interviewatelier.Atelier";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_KEY_CFBundleDisplayName = "面试手记";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+			};
+		};
+		000000000000000000000011 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "app.interviewatelier.Atelier";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_KEY_CFBundleDisplayName = "面试手记";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+			};
+		};
+		000000000000000000000012 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000010, 000000000000000000000011);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000A = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000012;
+			buildPhases = (00000000000000000000000D, 00000000000000000000000E, 00000000000000000000000F);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (00000000000000000000000C);
+			name = Atelier;
+			productName = Atelier;
+			productReference = 00000000000000000000000B;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000001F = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.cfbundle";
+			path = "AtelierTests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000020 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AtelierTests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000021 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000022 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000023 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000024 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "app.interviewatelier.AtelierTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Atelier.app/Atelier";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		000000000000000000000025 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "app.interviewatelier.AtelierTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Atelier.app/Atelier";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		000000000000000000000026 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000024, 000000000000000000000025);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000027 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000000A;
+			remoteInfo = Atelier;
+		};
+		000000000000000000000028 = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000000A;
+			targetProxy = 000000000000000000000027;
+		};
+		00000000000000000000001E = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000026;
+			buildPhases = (000000000000000000000021, 000000000000000000000022, 000000000000000000000023);
+			buildRules = ();
+			dependencies = (000000000000000000000028);
+			fileSystemSynchronizedGroups = (000000000000000000000020);
+			name = AtelierTests;
+			productName = AtelierTests;
+			productReference = 00000000000000000000001F;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		000000000000000000000033 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.cfbundle";
+			path = "AtelierUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000034 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AtelierUITests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000035 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000036 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000037 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000038 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "app.interviewatelier.AtelierUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				TEST_TARGET_NAME = Atelier;
+			};
+		};
+		000000000000000000000039 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "app.interviewatelier.AtelierUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				CODE_SIGN_STYLE = Automatic;
+				TEST_TARGET_NAME = Atelier;
+			};
+		};
+		00000000000000000000003A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000038, 000000000000000000000039);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000003B = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000000A;
+			remoteInfo = Atelier;
+		};
+		00000000000000000000003C = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000000A;
+			targetProxy = 00000000000000000000003B;
+		};
+		000000000000000000000032 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000003A;
+			buildPhases = (000000000000000000000035, 000000000000000000000036, 000000000000000000000037);
+			buildRules = ();
+			dependencies = (00000000000000000000003C);
+			fileSystemSynchronizedGroups = (000000000000000000000034);
+			name = AtelierUITests;
+			productName = AtelierUITests;
+			productReference = 000000000000000000000033;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		000000000000000000000003 = {
+			isa = PBXGroup;
+			children = (00000000000000000000000B, 00000000000000000000001F, 000000000000000000000033);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (00000000000000000000000C, 000000000000000000000020, 000000000000000000000034, 000000000000000000000003);
+			sourceTree = "<group>";
+		};
+		000000000000000000000001 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				TargetAttributes = {
+					00000000000000000000001E = {
+						TestTargetID = 00000000000000000000000A;
+					};
+					000000000000000000000032 = {
+						TestTargetID = 00000000000000000000000A;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000007;
+			developmentRegion = "zh-Hans";
+			knownRegions = ("zh-Hans", Base, en);
+			mainGroup = 000000000000000000000002;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 000000000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (00000000000000000000000A, 00000000000000000000001E, 000000000000000000000032);
+		};
+	};
+	rootObject = 000000000000000000000001;
+}
